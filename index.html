@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Aum Productions | Film Production House</title>
+  <meta name="description" content="Aum Productions is a film production house. We take on projects and help with production, from idea to final cut.">
+
+  <!-- Big Shoulders Display (poster-style headings) + Work Sans (body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="topbar">
+    <a class="brand" href="#top">Aum Productions</a>
+    <nav>
+      <ul class="menu">
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#contact" class="menu-cta">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- HERO: a film-frame look -->
+    <section id="top" class="hero">
+      <div class="frame">
+        <div class="frame-row">
+          <span class="rec">REC</span>
+          <span class="timecode" id="timecode">00:00:00:00</span>
+        </div>
+        <h1>Films, <span class="accent">produced.</span></h1>
+        <div class="frame-row">
+          <span>Aum Productions</span>
+          <span>Scene 01 / Take 01</span>
+        </div>
+      </div>
+      <p class="hero-sub">We take on projects and help bring them to the screen, from the first idea to the final cut.</p>
+      <a class="btn" href="#contact">Start a project</a>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="block two-col">
+      <div>
+        <p class="eyebrow">01 / About</p>
+        <h2>Who we are</h2>
+      </div>
+      <div class="prose">
+        <p>Aum Productions is a film production house. We take on projects and help with production at every stage.</p>
+        <p>Whether you have a finished script or only an idea, we can help you plan it, shoot it and finish it.</p>
+      </div>
+    </section>
+
+    <!-- SERVICES: the three stages of production -->
+    <section id="services" class="block">
+      <p class="eyebrow">02 / Services</p>
+      <h2>What we do</h2>
+      <div class="cards">
+        <article class="card">
+          <span class="num">01</span>
+          <h3>Pre-production</h3>
+          <p>Getting a project ready before the cameras roll.</p>
+          <ul>
+            <li>Script development</li>
+            <li>Budgeting and scheduling</li>
+            <li>Casting</li>
+            <li>Location scouting</li>
+          </ul>
+        </article>
+        <article class="card">
+          <span class="num">02</span>
+          <h3>Production</h3>
+          <p>Running the shoot from the first day to the last.</p>
+          <ul>
+            <li>Filming</li>
+            <li>Crew and equipment</li>
+            <li>On-set management</li>
+            <li>Sound recording</li>
+          </ul>
+        </article>
+        <article class="card">
+          <span class="num">03</span>
+          <h3>Post-production</h3>
+          <p>Turning the footage into the finished film.</p>
+          <ul>
+            <li>Editing</li>
+            <li>Sound design</li>
+            <li>Colour correction</li>
+            <li>Visual effects</li>
+          </ul>
+        </article>
+      </div>
+
+      <p class="types-label">Projects we take on</p>
+      <p class="types">Films / Ad films / Music videos / Corporate videos / Documentaries</p>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="block two-col">
+      <div>
+        <p class="eyebrow">03 / Contact</p>
+        <h2>Have a project in mind?</h2>
+        <ul class="contact-list">
+          <li><span>Email</span> <a href="mailto:rpsingh666@gmail.com">rpsingh666@gmail.com</a></li>
+        </ul>
+      </div>
+
+      <form id="enquiry" class="form">
+        <label for="name">Your name</label>
+        <input id="name" name="name" type="text" required autocomplete="name">
+
+        <label for="email">Your email</label>
+        <input id="email" name="email" type="email" required autocomplete="email">
+
+        <label for="message">Tell us about your project</label>
+        <textarea id="message" name="message" rows="5" required></textarea>
+
+        <button class="btn" type="submit">Send enquiry</button>
+        <p class="form-note" id="form-note" role="status"></p>
+      </form>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2026 Aum Productions</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
